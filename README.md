@@ -15,7 +15,7 @@
 1. 解压后双击「校园网自动认证配置工具.exe」
 2. 填写本校登录网址、WiFi名称、账号、密码、运营商
 3. 点「保存校园网配置」
-4. 点「开启WiFi自动连接」
+4. 双击 `install_autostart.cmd`，在 UAC 窗口点「是」，安装持续认证计划任务（登录时、WiFi 关联时、每分钟兜底）
 
 ## 检查更新
 配置界面点「检查更新」，自动从本仓库下载最新版本。
@@ -25,4 +25,6 @@
 - `config_gui.ps1` - 配置界面
 - `campus_auth.exe` - 静默启动器
 - `校园网自动认证配置工具.exe` - 配置界面启动器
+- `install_autostart.ps1` / `install_autostart.cmd` - 一键安装持续认证计划任务（需管理员）
+- `uninstall.cmd` - 卸载
 - `version.json` - 版本信息（检查更新用）
