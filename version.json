@@ -1,6 +1,6 @@
 {
-    "versionCode": 19,
-    "versionName": "3.3",
-    "changelog": "新增 install_autostart：一键安装持续认证计划任务（登录时、WiFi 关联时、每分钟兜底）",
+    "versionCode": 20,
+    "versionName": "3.4",
+    "changelog": "卸载程序彻底清理：删除持续认证计划任务、启动脚本与自动登录项，清除配置/凭据/日志，默认删除安装目录",
     "files": ["campus_auth.ps1", "config_gui.ps1", "campus_auth.exe", "校园网自动认证配置工具.exe", "install_autostart.ps1", "install_autostart.cmd"]
 }
