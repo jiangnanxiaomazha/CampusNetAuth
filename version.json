@@ -1,6 +1,6 @@
 {
-    "versionCode": 18,
-    "versionName": "3.2",
-    "changelog": "修复检查更新：改为二进制下载并自动替换后重启，不再损坏程序文件",
-    "files": ["campus_auth.ps1", "config_gui.ps1", "campus_auth.exe", "校园网自动认证配置工具.exe"]
+    "versionCode": 19,
+    "versionName": "3.3",
+    "changelog": "新增 install_autostart：一键安装持续认证计划任务（登录时、WiFi 关联时、每分钟兜底）",
+    "files": ["campus_auth.ps1", "config_gui.ps1", "campus_auth.exe", "校园网自动认证配置工具.exe", "install_autostart.ps1", "install_autostart.cmd"]
 }
