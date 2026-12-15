@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
     校园网自动认证 - 安装持续认证（计划任务）
 .DESCRIPTION
