@@ -209,7 +209,7 @@ function Set-WifiAutoConnect {
 function Uninstall-All {
     try {
         Start-Process -FilePath (Join-Path $scriptDir "uninstall.cmd") -Verb RunAs
-        Write-UI "已弹出提权窗口：请点击【是】以卸载自启项与计划任务"
+        Write-UI "已弹出提权窗口：请点击【是】，将卸载全部并清除配置、凭据与日志"
     } catch { Write-UI "启动失败：$($_.Exception.Message)" }
 }
 
